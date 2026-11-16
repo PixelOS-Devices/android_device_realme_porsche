@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2b6383e3_a5bb29be",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2026-11-16T08:30:19Z",
+      "side": 1,
+      "message": "Better to add pocket mode in rom itself",
+      "revId": "e0be4a9792d93c311c08efa769188554af8d4a71",
+      "serverId": "58543e18-2196-4633-8043-7787712585ad"
+    }
+  ]
+}
